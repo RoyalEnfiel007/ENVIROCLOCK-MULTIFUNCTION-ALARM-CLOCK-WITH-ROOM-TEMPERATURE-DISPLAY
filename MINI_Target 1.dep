@@ -1,0 +1,100 @@
+Dependencies for Project 'MINI', Target 'Target 1': (DO NOT MODIFY !)
+F (.\Startup.s)(0x532C14EA)(--cpu ARM7TDMI --pd "__EVAL SETA 1" -g --apcs=interwork -I C:\VECTOR\ARM\RV31\INC-I C:\VECTOR\ARM\CMSIS\Include-I C:\VECTOR\ARM\Inc\Philips--list .\startup.lst --xref -o .\startup.o --depend .\startup.d)
+F (.\adc.c)(0x690490E7)(-c --cpu ARM7TDMI -D__EVAL -g -O0 --apcs=interwork -I C:\VECTOR\ARM\RV31\INC-I C:\VECTOR\ARM\CMSIS\Include-I C:\VECTOR\ARM\Inc\Philips-o .\adc.o --omf_browse .\adc.crf --depend .\adc.d)
+I (add2148.h)(0x69048E85)
+I (C:\VECTOR\ARM\Inc\Philips\lpc21xx.h)(0x532C1500)
+I (lcd.h)(0x68FDF525)
+I (types.h)(0x68F2CDE1)
+I (lcd_defines.h)(0x6901FEF3)
+I (delay.h)(0x68F2D25C)
+I (interrupt.h)(0x68F692CE)
+I (rtc_defines.h)(0x68FA59EE)
+I (kpm_defines.h)(0x68FBB8FE)
+I (kpm.h)(0x68FBB915)
+I (menu.h)(0x6901F9BC)
+I (adc_defines.h)(0x6902899B)
+I (adc.h)(0x69028C74)
+I (pin_connect_block.h)(0x68F2CB94)
+F (.\delay.c)(0x68F2D24C)(-c --cpu ARM7TDMI -D__EVAL -g -O0 --apcs=interwork -I C:\VECTOR\ARM\RV31\INC-I C:\VECTOR\ARM\CMSIS\Include-I C:\VECTOR\ARM\Inc\Philips-o .\delay.o --omf_browse .\delay.crf --depend .\delay.d)
+I (types.h)(0x68F2CDE1)
+F (.\dupicate.c)(0x68FCA293)(-c --cpu ARM7TDMI -D__EVAL -g -O0 --apcs=interwork -I C:\VECTOR\ARM\RV31\INC-I C:\VECTOR\ARM\CMSIS\Include-I C:\VECTOR\ARM\Inc\Philips-o .\dupicate.o --omf_browse .\dupicate.crf --depend .\dupicate.d)
+I (add2148.h)(0x69048E85)
+I (C:\VECTOR\ARM\Inc\Philips\lpc21xx.h)(0x532C1500)
+I (lcd.h)(0x68FDF525)
+I (types.h)(0x68F2CDE1)
+I (lcd_defines.h)(0x6901FEF3)
+I (delay.h)(0x68F2D25C)
+I (interrupt.h)(0x68F692CE)
+I (rtc_defines.h)(0x68FA59EE)
+I (kpm_defines.h)(0x68FBB8FE)
+I (kpm.h)(0x68FBB915)
+I (menu.h)(0x6901F9BC)
+I (adc_defines.h)(0x6902899B)
+I (adc.h)(0x69028C74)
+I (pin_connect_block.h)(0x68F2CB94)
+F (.\interrupt.c)(0x68FBB38F)(-c --cpu ARM7TDMI -D__EVAL -g -O0 --apcs=interwork -I C:\VECTOR\ARM\RV31\INC-I C:\VECTOR\ARM\CMSIS\Include-I C:\VECTOR\ARM\Inc\Philips-o .\interrupt.o --omf_browse .\interrupt.crf --depend .\interrupt.d)
+I (types.h)(0x68F2CDE1)
+I (C:\VECTOR\ARM\Inc\Philips\LPC21xx.h)(0x532C1500)
+I (pin_function_defines.h)(0x68F2CB94)
+I (pin_connect_block.h)(0x68F2CB94)
+F (.\kpm.c)(0x69048A1B)(-c --cpu ARM7TDMI -D__EVAL -g -O0 --apcs=interwork -I C:\VECTOR\ARM\RV31\INC-I C:\VECTOR\ARM\CMSIS\Include-I C:\VECTOR\ARM\Inc\Philips-o .\kpm.o --omf_browse .\kpm.crf --depend .\kpm.d)
+I (types.h)(0x68F2CDE1)
+I (C:\VECTOR\ARM\Inc\Philips\LPC21xx.h)(0x532C1500)
+I (defines.h)(0x68F6385F)
+I (kpm_defines.h)(0x68FBB8FE)
+I (delay.h)(0x68F2D25C)
+F (.\lcd.c)(0x68F9B0E2)(-c --cpu ARM7TDMI -D__EVAL -g -O0 --apcs=interwork -I C:\VECTOR\ARM\RV31\INC-I C:\VECTOR\ARM\CMSIS\Include-I C:\VECTOR\ARM\Inc\Philips-o .\lcd.o --omf_browse .\lcd.crf --depend .\lcd.d)
+I (C:\VECTOR\ARM\Inc\Philips\LPC21xx.h)(0x532C1500)
+I (types.h)(0x68F2CDE1)
+I (defines.h)(0x68F6385F)
+I (lcd_defines.h)(0x6901FEF3)
+I (lcd.h)(0x68FDF525)
+I (delay.h)(0x68F2D25C)
+F (.\lcd_mini.c)(0x69049098)(-c --cpu ARM7TDMI -D__EVAL -g -O0 --apcs=interwork -I C:\VECTOR\ARM\RV31\INC-I C:\VECTOR\ARM\CMSIS\Include-I C:\VECTOR\ARM\Inc\Philips-o .\lcd_mini.o --omf_browse .\lcd_mini.crf --depend .\lcd_mini.d)
+I (add2148.h)(0x69048E85)
+I (C:\VECTOR\ARM\Inc\Philips\lpc21xx.h)(0x532C1500)
+I (lcd.h)(0x68FDF525)
+I (types.h)(0x68F2CDE1)
+I (lcd_defines.h)(0x6901FEF3)
+I (delay.h)(0x68F2D25C)
+I (interrupt.h)(0x68F692CE)
+I (rtc_defines.h)(0x68FA59EE)
+I (kpm_defines.h)(0x68FBB8FE)
+I (kpm.h)(0x68FBB915)
+I (menu.h)(0x6901F9BC)
+I (adc_defines.h)(0x6902899B)
+I (adc.h)(0x69028C74)
+I (pin_connect_block.h)(0x68F2CB94)
+F (.\menu.c)(0x6901FB82)(-c --cpu ARM7TDMI -D__EVAL -g -O0 --apcs=interwork -I C:\VECTOR\ARM\RV31\INC-I C:\VECTOR\ARM\CMSIS\Include-I C:\VECTOR\ARM\Inc\Philips-o .\menu.o --omf_browse .\menu.crf --depend .\menu.d)
+I (add2148.h)(0x69048E85)
+I (C:\VECTOR\ARM\Inc\Philips\lpc21xx.h)(0x532C1500)
+I (lcd.h)(0x68FDF525)
+I (types.h)(0x68F2CDE1)
+I (lcd_defines.h)(0x6901FEF3)
+I (delay.h)(0x68F2D25C)
+I (interrupt.h)(0x68F692CE)
+I (rtc_defines.h)(0x68FA59EE)
+I (kpm_defines.h)(0x68FBB8FE)
+I (kpm.h)(0x68FBB915)
+I (menu.h)(0x6901F9BC)
+I (adc_defines.h)(0x6902899B)
+I (adc.h)(0x69028C74)
+I (pin_connect_block.h)(0x68F2CB94)
+F (.\pin_connect_block.c)(0x68F9B0E2)(-c --cpu ARM7TDMI -D__EVAL -g -O0 --apcs=interwork -I C:\VECTOR\ARM\RV31\INC-I C:\VECTOR\ARM\CMSIS\Include-I C:\VECTOR\ARM\Inc\Philips-o .\pin_connect_block.o --omf_browse .\pin_connect_block.crf --depend .\pin_connect_block.d)
+I (C:\VECTOR\ARM\Inc\Philips\LPC21xx.h)(0x532C1500)
+I (types.h)(0x68F2CDE1)
+F (.\rtc.c)(0x6901C32E)(-c --cpu ARM7TDMI -D__EVAL -g -O0 --apcs=interwork -I C:\VECTOR\ARM\RV31\INC-I C:\VECTOR\ARM\CMSIS\Include-I C:\VECTOR\ARM\Inc\Philips-o .\rtc.o --omf_browse .\rtc.crf --depend .\rtc.d)
+I (add2148.h)(0x69048E85)
+I (C:\VECTOR\ARM\Inc\Philips\lpc21xx.h)(0x532C1500)
+I (lcd.h)(0x68FDF525)
+I (types.h)(0x68F2CDE1)
+I (lcd_defines.h)(0x6901FEF3)
+I (delay.h)(0x68F2D25C)
+I (interrupt.h)(0x68F692CE)
+I (rtc_defines.h)(0x68FA59EE)
+I (kpm_defines.h)(0x68FBB8FE)
+I (kpm.h)(0x68FBB915)
+I (menu.h)(0x6901F9BC)
+I (adc_defines.h)(0x6902899B)
+I (adc.h)(0x69028C74)
+I (pin_connect_block.h)(0x68F2CB94)

@@ -1,0 +1,85 @@
+Dependencies for Project 'NEW', Target 'Target 1': (DO NOT MODIFY !)
+F (.\Startup.s)(0x532B6522)(--cpu ARM7TDMI --pd "__EVAL SETA 1" -g --apcs=interwork -I C:\Keil\ARM\RV31\INC-I C:\Keil\ARM\CMSIS\Include-I C:\Keil\ARM\Inc\Philips--list .\startup.lst --xref -o .\startup.o --depend .\startup.d)
+F (.\delay.c)(0x68F22284)(-c --cpu ARM7TDMI -D__EVAL -g -O0 --apcs=interwork -I C:\Keil\ARM\RV31\INC-I C:\Keil\ARM\CMSIS\Include-I C:\Keil\ARM\Inc\Philips-o .\delay.o --omf_browse .\delay.crf --depend .\delay.d)
+I (types.h)(0x68F21E18)
+F (.\pin_connect_block.c)(0x68F9011A)(-c --cpu ARM7TDMI -D__EVAL -g -O0 --apcs=interwork -I C:\Keil\ARM\RV31\INC-I C:\Keil\ARM\CMSIS\Include-I C:\Keil\ARM\Inc\Philips-o .\pin_connect_block.o --omf_browse .\pin_connect_block.crf --depend .\pin_connect_block.d)
+I (C:\Keil\ARM\Inc\Philips\LPC21xx.h)(0x532C1500)
+I (types.h)(0x68F21E18)
+F (.\interrupt.c)(0x68FB03C6)(-c --cpu ARM7TDMI -D__EVAL -g -O0 --apcs=interwork -I C:\Keil\ARM\RV31\INC-I C:\Keil\ARM\CMSIS\Include-I C:\Keil\ARM\Inc\Philips-o .\interrupt.o --omf_browse .\interrupt.crf --depend .\interrupt.d)
+I (types.h)(0x68F21E18)
+I (C:\Keil\ARM\Inc\Philips\LPC21xx.h)(0x532C1500)
+I (pin_function_defines.h)(0x68F21BCC)
+I (pin_connect_block.h)(0x68F21BCC)
+F (.\lcd_mini.c)(0x6903E0D0)(-c --cpu ARM7TDMI -D__EVAL -g -O0 --apcs=interwork -I C:\Keil\ARM\RV31\INC-I C:\Keil\ARM\CMSIS\Include-I C:\Keil\ARM\Inc\Philips-o .\lcd_mini.o --omf_browse .\lcd_mini.crf --depend .\lcd_mini.d)
+I (add2148.h)(0x6903E50C)
+I (C:\Keil\ARM\Inc\Philips\lpc21xx.h)(0x532C1500)
+I (lcd.h)(0x68FD455C)
+I (types.h)(0x68F21E18)
+I (lcd_defines.h)(0x69014F2A)
+I (delay.h)(0x68F22294)
+I (interrupt.h)(0x68F5E306)
+I (rtc_defines.h)(0x68F9AA26)
+I (kpm_defines.h)(0x68FB0936)
+I (kpm.h)(0x68FB094C)
+I (menu.h)(0x690149F4)
+I (adc_defines.h)(0x6901D9D2)
+I (adc.h)(0x6901DCAC)
+I (pin_connect_block.h)(0x68F21BCC)
+F (.\lcd.c)(0x68F9011A)(-c --cpu ARM7TDMI -D__EVAL -g -O0 --apcs=interwork -I C:\Keil\ARM\RV31\INC-I C:\Keil\ARM\CMSIS\Include-I C:\Keil\ARM\Inc\Philips-o .\lcd.o --omf_browse .\lcd.crf --depend .\lcd.d)
+I (C:\Keil\ARM\Inc\Philips\LPC21xx.h)(0x532C1500)
+I (types.h)(0x68F21E18)
+I (defines.h)(0x68F58896)
+I (lcd_defines.h)(0x69014F2A)
+I (lcd.h)(0x68FD455C)
+I (delay.h)(0x68F22294)
+F (.\rtc.c)(0x69011366)(-c --cpu ARM7TDMI -D__EVAL -g -O0 --apcs=interwork -I C:\Keil\ARM\RV31\INC-I C:\Keil\ARM\CMSIS\Include-I C:\Keil\ARM\Inc\Philips-o .\rtc.o --omf_browse .\rtc.crf --depend .\rtc.d)
+I (add2148.h)(0x6903E50C)
+I (C:\Keil\ARM\Inc\Philips\lpc21xx.h)(0x532C1500)
+I (lcd.h)(0x68FD455C)
+I (types.h)(0x68F21E18)
+I (lcd_defines.h)(0x69014F2A)
+I (delay.h)(0x68F22294)
+I (interrupt.h)(0x68F5E306)
+I (rtc_defines.h)(0x68F9AA26)
+I (kpm_defines.h)(0x68FB0936)
+I (kpm.h)(0x68FB094C)
+I (menu.h)(0x690149F4)
+I (adc_defines.h)(0x6901D9D2)
+I (adc.h)(0x6901DCAC)
+I (pin_connect_block.h)(0x68F21BCC)
+F (.\kpm.c)(0x6903DA52)(-c --cpu ARM7TDMI -D__EVAL -g -O0 --apcs=interwork -I C:\Keil\ARM\RV31\INC-I C:\Keil\ARM\CMSIS\Include-I C:\Keil\ARM\Inc\Philips-o .\kpm.o --omf_browse .\kpm.crf --depend .\kpm.d)
+I (types.h)(0x68F21E18)
+I (C:\Keil\ARM\Inc\Philips\LPC21xx.h)(0x532C1500)
+I (defines.h)(0x68F58896)
+I (kpm_defines.h)(0x68FB0936)
+I (delay.h)(0x68F22294)
+F (.\menu.c)(0x69014BBA)(-c --cpu ARM7TDMI -D__EVAL -g -O0 --apcs=interwork -I C:\Keil\ARM\RV31\INC-I C:\Keil\ARM\CMSIS\Include-I C:\Keil\ARM\Inc\Philips-o .\menu.o --omf_browse .\menu.crf --depend .\menu.d)
+I (add2148.h)(0x6903E50C)
+I (C:\Keil\ARM\Inc\Philips\lpc21xx.h)(0x532C1500)
+I (lcd.h)(0x68FD455C)
+I (types.h)(0x68F21E18)
+I (lcd_defines.h)(0x69014F2A)
+I (delay.h)(0x68F22294)
+I (interrupt.h)(0x68F5E306)
+I (rtc_defines.h)(0x68F9AA26)
+I (kpm_defines.h)(0x68FB0936)
+I (kpm.h)(0x68FB094C)
+I (menu.h)(0x690149F4)
+I (adc_defines.h)(0x6901D9D2)
+I (adc.h)(0x6901DCAC)
+I (pin_connect_block.h)(0x68F21BCC)
+F (.\adc.c)(0x6903E11E)(-c --cpu ARM7TDMI -D__EVAL -g -O0 --apcs=interwork -I C:\Keil\ARM\RV31\INC-I C:\Keil\ARM\CMSIS\Include-I C:\Keil\ARM\Inc\Philips-o .\adc.o --omf_browse .\adc.crf --depend .\adc.d)
+I (add2148.h)(0x6903E50C)
+I (C:\Keil\ARM\Inc\Philips\lpc21xx.h)(0x532C1500)
+I (lcd.h)(0x68FD455C)
+I (types.h)(0x68F21E18)
+I (lcd_defines.h)(0x69014F2A)
+I (delay.h)(0x68F22294)
+I (interrupt.h)(0x68F5E306)
+I (rtc_defines.h)(0x68F9AA26)
+I (kpm_defines.h)(0x68FB0936)
+I (kpm.h)(0x68FB094C)
+I (menu.h)(0x690149F4)
+I (adc_defines.h)(0x6901D9D2)
+I (adc.h)(0x6901DCAC)
+I (pin_connect_block.h)(0x68F21BCC)
